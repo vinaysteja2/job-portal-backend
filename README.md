@@ -91,8 +91,8 @@ npm start
 
 docker run -p 3306:3306 \
 --name=jobportaldb \
--e MYSQL_ROOT_PASSWORD=root \
--e MYSQL_DATABASE=jobportal \
+-e MYSQL_ROOT_PASSWORD=\
+-e MYSQL_DATABASE=\
 -d mysql
 
 ---
